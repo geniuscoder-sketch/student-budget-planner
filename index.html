@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <title>Student Budget Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header>
+    <h1>Student Budget Planner</h1>
+    <p>Your budget, your decisions, your control.</p>
+ </header>
+<main>
+ <section>
+    <h2>My Budget</h2>
+    <form>
+     <label for="period">Budget Period</label>
+      <select id="period">
+        <option>Daily</option>
+        <option>Weekly</option>
+        <option>Monthly</option>
+        <option>Yearly</option>
+       </select>
+      <label for="allowance">Allowance Amount</label>
+        <input type="number" min="0" step="1" id="allowance" required placeholder="Enter your allowance">
+        <button type="submit">Save Budget</button>
+    </form>      
+ </section>
+ <section>
+    <h2>My Expenses</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Category</th>
+                <th>Expense Name</th>
+                <th>Expense Amount</th>
+                <th>Date</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="expense-list">
+
+        </tbody>
+    </table>
+    <form>
+        <label for="categories">Category of Expense</label>
+        <select id="categories">
+            <option value="" disabled selected>Select a category</option>
+            <option value="food">Food</option>
+            <option value="transport">Transport</option>
+            <option value="self-care">Self-care</option>
+            <option value="utilities">Utilities</option>
+        </select>
+        <label for="expense-name">Expense Name</label>
+        <input type="text" id="expense-name" required placeholder="Enter expense name">
+        <label for="expense-amount">Expense Amount</label>
+        <input type="number" min="0" step="1" id="expense-amount" required placeholder="Enter expense amount">
+        <button type="submit">Save Expense</button>
+    </form>
+ </section>
+</main>    
+<script src="script.js"></script>
+</body>
+</html>

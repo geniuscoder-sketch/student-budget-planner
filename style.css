@@ -1,0 +1,13 @@
+body {
+    background-color: white;
+    font-family: Arial, sans-serif
+}
+p {
+    color: blue;
+}
+h1 {
+    font-size: 32px;
+    font-weight: 700 ;
+    text-align: left;
+    margin-bottom: 20px;
+}
