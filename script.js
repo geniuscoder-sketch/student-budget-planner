@@ -33,6 +33,6 @@ expenseForm.addEventListener("submit", function(event) {
     const category = categoryInput.value;
     const expenseName = expenseNameInput.value;
     const expenseAmount = Number(expenseAmountInput.value);
-    const newRow = document,createElement("tr");
+    const newRow = document.createElement("tr");
 })
 
