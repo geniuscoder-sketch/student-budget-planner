@@ -1,18 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
      <title>Student Budget Planner</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
  <header>
     <h1>Student Budget Planner</h1>
     <p>Your budget, your decisions, your control.</p>
  </header>
+
 <main>
+    <!--Budget section-->
  <section>
     <h2>My Budget</h2>
-    <form>
+    <form id="budget-form">
      <label for="period">Budget Period</label>
       <select id="period">
         <option>Daily</option>
@@ -22,9 +27,12 @@
        </select>
       <label for="allowance">Allowance Amount</label>
         <input type="number" min="0" step="1" id="allowance" required placeholder="Enter your allowance">
-        <button type="submit">Save Budget</button>
-    </form>      
+        <button type="submit" id="save-budget">Save Budget</button>
+    </form>  
+    <p id="remaining-balance">Remaining Balance: 0 FCFA </p>    
  </section>
+
+    <!--Expenses section-->
  <section>
     <h2>My Expenses</h2>
     <table>
@@ -41,7 +49,7 @@
 
         </tbody>
     </table>
-    <form>
+    <form id="expense-form">
         <label for="categories">Category of Expense</label>
         <select id="categories">
             <option value="" disabled selected>Select a category</option>
@@ -57,7 +65,11 @@
         <button type="submit">Save Expense</button>
     </form>
  </section>
-</main>    
+
+</main> 
+
 <script src="script.js"></script>
+
 </body>
+
 </html>
