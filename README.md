@@ -27,9 +27,9 @@ It also displays a warning when the total expenses exceed the allowance and save
  
  Follow these simple steps to use the app:
 
- - Open its interface using the link below.
+ - Open its interface using the link below:
 
- [Open Student Budget Planner](https://student-budget-planner-pnnc.netlify.app/)
+ https://student-budget-planner-pnnc.netlify.app/
   
  - Select a budget period and enter an allowance amount, then click the "Save Budget" button.
 
