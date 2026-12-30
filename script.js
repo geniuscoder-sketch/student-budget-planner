@@ -1,7 +1,6 @@
 //a. Connect JS to HTML elements
 const expenseList = document.getElementById("expense-list");
 const allowanceInput = document.getElementById("allowance");
-const saveBudgetButton = document.getElementById("save-budget");
 const budgetForm = document.getElementById("budget-form");
 const remainingBalanceDisplay = document.getElementById("remaining-balance");
 const expenseForm = document.getElementById("expense-form");
@@ -11,7 +10,7 @@ const expenseAmountInput = document.getElementById("expense-amount");
 const budgetWarning = document.getElementById("budget-warning");
 
 //b. App variables
-const projectName = "Student Budget Planner";
+
   let currency = "FCFA";
   let allowance = 0;
   let totalExpenses = 0;
@@ -81,7 +80,7 @@ function saveData(){
       totalExpenses -= expense.amount;
       calculateBalance();
       saveData();
-      newRow.remove();
+      renderExpenses();
     }
   })     
 
@@ -104,6 +103,10 @@ function saveData(){
 
  budgetForm.addEventListener("submit", function(event) {
     event.preventDefault();
+   if (allowanceInput.value === "" || Number(allowanceInput.value)<=0) {
+    alert("Please enter a valid allowance");
+    return;
+   } 
  allowance = Number(allowanceInput.value);
  calculateBalance();
  saveData();
@@ -145,8 +148,9 @@ function saveData(){
      saveData();
      renderExpenses();
 
-     expenseForm.re
-});
+     expenseForm.reset();
+    })
+
  loadData();
  renderExpenses();
 
