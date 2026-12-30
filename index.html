@@ -26,10 +26,11 @@
         <option>Yearly</option>
        </select>
       <label for="allowance">Allowance Amount</label>
-        <input type="number" min="0" step="1" id="allowance" required placeholder="Enter your allowance">
+        <input type="number" min="1" step="1" id="allowance" required placeholder="Enter your allowance">
         <button type="submit" id="save-budget">Save Budget</button>
     </form>  
-    <p id="remaining-balance">Remaining Balance: 0 FCFA </p>    
+    <p id="remaining-balance">Remaining Balance: 0 FCFA </p>  
+    <p id="budget-warning"></p>  
  </section>
 
     <!--Expenses section-->
@@ -61,7 +62,7 @@
         <label for="expense-name">Expense Name</label>
         <input type="text" id="expense-name" required placeholder="Enter expense name">
         <label for="expense-amount">Expense Amount</label>
-        <input type="number" min="0" step="1" id="expense-amount" required placeholder="Enter expense amount">
+        <input type="number" min="1" step="1" id="expense-amount" required placeholder="Enter expense amount">
         <button type="submit">Save Expense</button>
     </form>
  </section>
